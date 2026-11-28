@@ -1,4 +1,7 @@
-"""The Moon finally answers back: one line, written to /output/entry.txt."""
+"""The Moon finally answers back: one line, written to /output/entry.txt.
+
+Four billion years of listening, one line of feedback.
+"""
 
 import sys
 
